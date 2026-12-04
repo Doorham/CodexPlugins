@@ -1,14 +1,16 @@
-# CodexTools 0.32.30 与 UpdreamBridge 1.4.0
+# CodexTools 0.32.30 更新说明
 
-2026-11-10 · Althy、DRHW、Codex；保留既有贡献者署名。
+## 当前下载与更新方式 · 2026-12-04
 
-## 更新方法
+首次安装或升级旧工具箱，请下载本页的 CodexTools-Setup-0.32.30.exe。已使用 0.32.30 的用户直接打开「本机 → 更新插件」。新装插件从「插件中心」选择。
 
-1. 下载并运行 `CodexTools-Setup-0.32.30.exe`，完成工具箱更新。
-2. 打开工具箱，在“本机”页更新 UpdreamBridge 至 **1.4.0**；尚未安装的从“插件中心”安装。
-3. 以后同一通信协议下的模型、参数、图片／视频业务及新增动作，只更新 UDB 插件。
+本期插件更新：[UpdreamBridge 1.5.3](https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.5.3) · [国内网站直连 1.2.23](https://github.com/Doorham/CodexTools-Plugins/releases/tag/cn-proxy-bypass-v1.2.23) · [Codex 环境补全与软件安装检查 1.5.14](https://github.com/Doorham/CodexTools-Plugins/releases/tag/plugins-environment-v1.5.14)。
 
-## 本次变化
+此工具箱 Release 中的 UpdreamBridge-1.4.0.zip 和校验文件对应 11 月 10 日随附的版本。手动安装最新 UDB 请使用上面的独立插件下载入口。
+
+## 2026-11-10 工具箱 0.32.30 与 UDB 1.4.0 发布记录
+
+Althy、DRHW、Codex；保留既有贡献者署名。
 
 - UDB 业务从工具箱迁出，由插件自带工作程序和运行库执行。首次迁移需上述一次本体更新，不要求用户安装 Python 或 Git。
 - 新增绘梦 2.1：最多9张参考图，1K／2K／4K，15种画幅，单次1–4张。

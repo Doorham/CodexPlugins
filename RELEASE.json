@@ -13,5 +13,11 @@
     "bytes": 11576043
   },
   "release": "https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.30",
-  "legacyBranch": "legacy/scattered-toolbox"
+  "legacyBranch": "legacy/scattered-toolbox",
+  "currentPlugin": {
+    "id": "updream-bridge",
+    "version": "1.5.3",
+    "release": "https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.5.3",
+    "sha256": "f3bde8f5a4da56b28bb70adb9288e5ea707ea61cfcb53f0d2b7608029247f38d"
+  }
 }
