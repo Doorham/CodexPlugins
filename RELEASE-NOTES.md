@@ -12,7 +12,7 @@
 - [0.32.31](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.31) 首次提供内置 Skill 页面。
 
 <!-- toolbox:plugins -->
-Skill 中心 1.2.0 最低需要工具箱 0.32.30，UDB 1.6.0 最低需要 0.32.30。满足要求时从「本机 → 更新插件」升级，新插件在「插件中心」安装。安装奥山 Skill 需要 Codex、Git for Windows 和 GitHub 网络。
+Skill 中心 1.3.1 最低需要工具箱 0.32.30，UDB 1.6.0 最低需要 0.32.30。满足要求时从「本机 → 更新插件」升级，新插件在「插件中心」安装。安装奥山 Skill 需要 Codex、Git for Windows 和 GitHub 网络。
 
 [公共插件目录](https://github.com/Doorham/CodexTools-Plugins) · [UDB 独立下载](https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.6.0)
 <!-- /toolbox:plugins -->
