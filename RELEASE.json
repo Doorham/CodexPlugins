@@ -1,25 +1,25 @@
 {
   "product": "CodexTools",
   "version": "0.32.33",
-  "udbVersion": "1.5.3",
+  "udbVersion": "1.6.0",
   "setup": {
     "file": "CodexTools-Setup-0.32.33.exe",
     "sha256": "72262f50ae24957dd6816d147c6bc13ef57a4ef2422e8560d16660192ff993ad",
     "bytes": 19362571
   },
   "plugin": {
-    "file": "UpdreamBridge-1.5.3.zip",
-    "sha256": "f3bde8f5a4da56b28bb70adb9288e5ea707ea61cfcb53f0d2b7608029247f38d",
-    "bytes": 11578902,
-    "release": "https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.5.3"
+    "file": "UpdreamBridge-1.6.0.zip",
+    "sha256": "1e04a5ae0da56b40902b40a7fa443416585d01e0d3f2c1afd6344f3e64ba2dcb",
+    "bytes": 11581939,
+    "release": "https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.6.0"
   },
   "release": "https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.33",
   "legacyBranch": "legacy/scattered-toolbox",
   "currentPlugin": {
     "id": "updream-bridge",
-    "version": "1.5.3",
-    "release": "https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.5.3",
-    "sha256": "f3bde8f5a4da56b28bb70adb9288e5ea707ea61cfcb53f0d2b7608029247f38d"
+    "version": "1.6.0",
+    "release": "https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.6.0",
+    "sha256": "1e04a5ae0da56b40902b40a7fa443416585d01e0d3f2c1afd6344f3e64ba2dcb"
   },
   "date": "2026-12-07",
   "developers": [
