@@ -1,6 +1,31 @@
-# CodexTools 0.32.30 更新说明
+# CodexTools 0.32.33 更新说明
 
-## 当前下载与更新方式 · 2026-12-04
+2026-12-07 · Doorham
+
+工具箱将 Skill 页面移入独立的 [Skill 中心](https://github.com/Doorham/CodexTools-Plugins)。在「插件中心」安装后，从「本机」打开。原有奥山 Skill 可继续使用。后续可单独更新插件。
+
+[下载 0.32.33 Setup](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.33) · [校验值](SHA256SUMS.txt)
+
+## 2026-12-07 版本沿革
+
+- [0.32.32](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.32) 修复桌面启动时 Codex 和 Git 的定位。
+- [0.32.31](https://github.com/Doorham/CodexPlugins/releases/tag/toolbox-v0.32.31) 首次提供内置 Skill 页面。
+
+<!-- toolbox:plugins -->
+打开「插件中心」安装新插件，已安装的从「本机 → 更新插件」升级。**Skill 中心 1.0.0 和 UpdreamBridge 1.5.3 最低需要工具箱 0.32.30**。已满足要求时可单独更新插件，保留原有设置和任务记录。
+
+安装 Skill 中心后从「本机」打开。首版提供「魔兽世界奥山协助」，沿用已安装的 Skill。安装该 Skill 需要 Codex、Git for Windows 和 GitHub 网络。
+
+[公共插件目录](https://github.com/Doorham/CodexTools-Plugins) · [UDB 1.5.3 独立下载与更新说明](https://github.com/Doorham/CodexTools-Plugins/releases/tag/updream-bridge-v1.5.3)
+<!-- /toolbox:plugins -->
+
+---
+
+## 历史版本归档
+
+## 0.32.30 历史更新说明
+
+### 2026-12-04 当时的更新方式
 
 首次安装或升级旧工具箱，请下载本页的 CodexTools-Setup-0.32.30.exe。已使用 0.32.30 的用户直接打开「本机 → 更新插件」。新装插件从「插件中心」选择。
 
