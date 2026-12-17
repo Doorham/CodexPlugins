@@ -29,9 +29,9 @@
   "catalog": "https://raw.githubusercontent.com/Doorham/CodexTools-Plugins/main/catalog.json",
   "skillCenter": {
     "id": "codex-skill-center",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "minimumToolboxVersion": "0.32.30",
-    "package": "https://raw.githubusercontent.com/Doorham/CodexTools-Plugins/main/packages/codex-skill-center/1.4.0.zip",
-    "sha256": "e6f0879fc53c9d4110418d8cafbbe3edd020c629da3748f4f832d8a12f529a9c"
+    "package": "https://raw.githubusercontent.com/Doorham/CodexTools-Plugins/main/packages/codex-skill-center/1.5.0.zip",
+    "sha256": "845411c051f4a2e989cf00f0c12572a8baebe57dabb9a8c1f3950165c1e6fae9"
   }
 }
