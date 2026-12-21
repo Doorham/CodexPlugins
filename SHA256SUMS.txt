@@ -1,2 +1,2 @@
 72262f50ae24957dd6816d147c6bc13ef57a4ef2422e8560d16660192ff993ad  CodexTools-Setup-0.32.33.exe
-4b459dff757ecf8f510d8a024ee71546aea93c98b6c8475e3fa9c8ea0c0f2b72  UpdreamBridge-1.7.0.zip
+ddd1524dd3b1e01fb0bae2101791b81dacdc41b6de50a302af13b6b598d9c2bb  UpdreamBridge-1.8.0.zip
